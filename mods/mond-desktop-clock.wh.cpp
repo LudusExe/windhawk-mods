@@ -2,7 +2,7 @@
 // @id mond-desktop-clock
 // @name Mond Desktop Clock
 // @description A universal desktop clock widget with configurable typography, layout, and placement.
-// @version 4.0
+// @version 5.1
 // @author Elmidin Mahmud
 // @github https://github.com/elmidin
 // @include windhawk.exe
@@ -55,6 +55,13 @@ Fonts must be installed in Windows. Missing fonts are silently substituted by Wi
 
 // ==WindhawkModSettings==
 /*
+- language: english
+  $name: "Language: Widget language"
+  $description: Select the language used for weekday and month names.
+  $options:
+    - english: English
+    - italian: Italiano
+
 - mainHeading: day
   $name: "Layout: Main heading (top row)"
   $options:
@@ -326,230 +333,156 @@ Fonts must be installed in Windows. Missing fonts are silently substituted by Wi
     - weekday:
         - color1: ""
           $name: Weekday letter 1 colour
-          #! $format: colorRgb
         - shadow1: ""
           $name: Weekday letter 1 shadow
-          #! $format: colorRgb
         - color2: ""
           $name: Weekday letter 2 colour
-          #! $format: colorRgb
         - shadow2: ""
           $name: Weekday letter 2 shadow
-          #! $format: colorRgb
         - color3: ""
           $name: Weekday letter 3 colour
-          #! $format: colorRgb
         - shadow3: ""
           $name: Weekday letter 3 shadow
-          #! $format: colorRgb
         - color4: ""
           $name: Weekday letter 4 colour
-          #! $format: colorRgb
         - shadow4: ""
           $name: Weekday letter 4 shadow
-          #! $format: colorRgb
         - color5: ""
           $name: Weekday letter 5 colour
-          #! $format: colorRgb
         - shadow5: ""
           $name: Weekday letter 5 shadow
-          #! $format: colorRgb
         - color6: ""
           $name: Weekday letter 6 colour
-          #! $format: colorRgb
         - shadow6: ""
           $name: Weekday letter 6 shadow
-          #! $format: colorRgb
         - color7: ""
           $name: Weekday letter 7 colour
-          #! $format: colorRgb
         - shadow7: ""
           $name: Weekday letter 7 shadow
-          #! $format: colorRgb
         - color8: ""
           $name: Weekday letter 8 colour
-          #! $format: colorRgb
         - shadow8: ""
           $name: Weekday letter 8 shadow
-          #! $format: colorRgb
         - color9: ""
           $name: Weekday letter 9 colour
-          #! $format: colorRgb
         - shadow9: ""
           $name: Weekday letter 9 shadow
-          #! $format: colorRgb
       $name: Weekday letters
     - date:
         - color1: ""
           $name: Date letter 1 colour
-          #! $format: colorRgb
         - shadow1: ""
           $name: Date letter 1 shadow
-          #! $format: colorRgb
         - color2: ""
           $name: Date letter 2 colour
-          #! $format: colorRgb
         - shadow2: ""
           $name: Date letter 2 shadow
-          #! $format: colorRgb
         - color3: ""
           $name: Date letter 3 colour
-          #! $format: colorRgb
         - shadow3: ""
           $name: Date letter 3 shadow
-          #! $format: colorRgb
         - color4: ""
           $name: Date letter 4 colour
-          #! $format: colorRgb
         - shadow4: ""
           $name: Date letter 4 shadow
-          #! $format: colorRgb
         - color5: ""
           $name: Date letter 5 colour
-          #! $format: colorRgb
         - shadow5: ""
           $name: Date letter 5 shadow
-          #! $format: colorRgb
         - color6: ""
           $name: Date letter 6 colour
-          #! $format: colorRgb
         - shadow6: ""
           $name: Date letter 6 shadow
-          #! $format: colorRgb
         - color7: ""
           $name: Date letter 7 colour
-          #! $format: colorRgb
         - shadow7: ""
           $name: Date letter 7 shadow
-          #! $format: colorRgb
         - color8: ""
           $name: Date letter 8 colour
-          #! $format: colorRgb
         - shadow8: ""
           $name: Date letter 8 shadow
-          #! $format: colorRgb
         - color9: ""
           $name: Date letter 9 colour
-          #! $format: colorRgb
         - shadow9: ""
           $name: Date letter 9 shadow
-          #! $format: colorRgb
         - color10: ""
           $name: Date letter 10 colour
-          #! $format: colorRgb
         - shadow10: ""
           $name: Date letter 10 shadow
-          #! $format: colorRgb
         - color11: ""
           $name: Date letter 11 colour
-          #! $format: colorRgb
         - shadow11: ""
           $name: Date letter 11 shadow
-          #! $format: colorRgb
         - color12: ""
           $name: Date letter 12 colour
-          #! $format: colorRgb
         - shadow12: ""
           $name: Date letter 12 shadow
-          #! $format: colorRgb
         - color13: ""
           $name: Date letter 13 colour
-          #! $format: colorRgb
         - shadow13: ""
           $name: Date letter 13 shadow
-          #! $format: colorRgb
         - color14: ""
           $name: Date letter 14 colour
-          #! $format: colorRgb
         - shadow14: ""
           $name: Date letter 14 shadow
-          #! $format: colorRgb
         - color15: ""
           $name: Date letter 15 colour
-          #! $format: colorRgb
         - shadow15: ""
           $name: Date letter 15 shadow
-          #! $format: colorRgb
         - color16: ""
           $name: Date letter 16 colour
-          #! $format: colorRgb
         - shadow16: ""
           $name: Date letter 16 shadow
-          #! $format: colorRgb
         - color17: ""
           $name: Date letter 17 colour
-          #! $format: colorRgb
         - shadow17: ""
           $name: Date letter 17 shadow
-          #! $format: colorRgb
       $name: Date letters
     - time:
         - color1: ""
           $name: Time letter 1 colour
-          #! $format: colorRgb
         - shadow1: ""
           $name: Time letter 1 shadow
-          #! $format: colorRgb
         - color2: ""
           $name: Time letter 2 colour
-          #! $format: colorRgb
         - shadow2: ""
           $name: Time letter 2 shadow
-          #! $format: colorRgb
         - color3: ""
           $name: Time letter 3 colour
-          #! $format: colorRgb
         - shadow3: ""
           $name: Time letter 3 shadow
-          #! $format: colorRgb
         - color4: ""
           $name: Time letter 4 colour
-          #! $format: colorRgb
         - shadow4: ""
           $name: Time letter 4 shadow
-          #! $format: colorRgb
         - color5: ""
           $name: Time letter 5 colour
-          #! $format: colorRgb
         - shadow5: ""
           $name: Time letter 5 shadow
-          #! $format: colorRgb
         - color6: ""
           $name: Time letter 6 colour
-          #! $format: colorRgb
         - shadow6: ""
           $name: Time letter 6 shadow
-          #! $format: colorRgb
         - color7: ""
           $name: Time letter 7 colour
-          #! $format: colorRgb
         - shadow7: ""
           $name: Time letter 7 shadow
-          #! $format: colorRgb
         - color8: ""
           $name: Time letter 8 colour
-          #! $format: colorRgb
         - shadow8: ""
           $name: Time letter 8 shadow
-          #! $format: colorRgb
         - color9: ""
           $name: Time letter 9 colour
-          #! $format: colorRgb
         - shadow9: ""
           $name: Time letter 9 shadow
-          #! $format: colorRgb
         - color10: ""
           $name: Time letter 10 colour
-          #! $format: colorRgb
         - shadow10: ""
           $name: Time letter 10 shadow
-          #! $format: colorRgb
         - color11: ""
           $name: Time letter 11 colour
-          #! $format: colorRgb
         - shadow11: ""
           $name: Time letter 11 shadow
-          #! $format: colorRgb
       $name: Time letters
   $name: "Per-letter colours and shadows"
   $description: Letters are numbered from the left starting at 1, counting spaces. Blank entries use the row's colours. In 12-hour time the hour isn't zero-padded, so time letters shift by one between 12:00 and 1:00 (letter 3 is ":" in 1:05 but "0" in 12:05).
@@ -628,6 +561,8 @@ static HMODULE g_shcore = nullptr;
 static GetDpiForMonitor_t g_getDpiForMonitor = nullptr;
 
 struct Settings {
+  // Language
+  std::wstring language;
   // Layout
   std::wstring mainHeading;
   Align alignment;
@@ -698,18 +633,18 @@ static COLORREF ParseColor(const wchar_t* s) {
 }
 
 static COLORREF LoadColorSetting(const wchar_t* name, COLORREF fallback) {
-  WindhawkUtils::StringSetting value(name);
+  auto value = WindhawkUtils::StringSetting::make(name);
   return *value.get() ? ParseColor(value.get()) : fallback;
 }
 
 static int LoadShadowOffset(const wchar_t* name, int fallback) {
-  WindhawkUtils::StringSetting value(name);
+  auto value = WindhawkUtils::StringSetting::make(name);
   return *value.get() ? std::clamp(_wtoi(value.get()), 0, 20) : fallback;
 }
 
 static std::wstring LoadStringSetting(const wchar_t* name,
                                       const wchar_t* fallback) {
-  WindhawkUtils::StringSetting value(name);
+  auto value = WindhawkUtils::StringSetting::make(name);
   return *value.get() ? value.get() : fallback;
 }
 
@@ -815,15 +750,46 @@ static int WeekdayKerning(UINT dpi) {
 // ---------------------------------------------------------------------------
 // Text
 
-static const wchar_t* const kWeekdays[] = {
-    L"SUNDAY", L"MONDAY", L"TUESDAY", L"WEDNESDAY",
-    L"THURSDAY", L"FRIDAY", L"SATURDAY"};
-static const wchar_t* const kMonths[] = {
-    L"January", L"February", L"March", L"April", L"May", L"June",
-    L"July", L"August", L"September", L"October", L"November", L"December"};
+static const wchar_t* const kWeekdaysEnglish[] = {
+    L"SUNDAY",
+    L"MONDAY",
+    L"TUESDAY",
+    L"WEDNESDAY",
+    L"THURSDAY",
+    L"FRIDAY",
+    L"SATURDAY"
+};
+
+static const wchar_t* const kWeekdaysItalian[] = {
+    L"DOMENICA",
+    L"LUNEDÌ",
+    L"MARTEDÌ",
+    L"MERCOLEDÌ",
+    L"GIOVEDÌ",
+    L"VENERDÌ",
+    L"SABATO"
+};
+
+static const wchar_t* const kMonthsEnglish[] = {
+    L"January", L"February", L"March", L"April",
+    L"May", L"June", L"July", L"August",
+    L"September", L"October", L"November", L"December"
+};
+
+static const wchar_t* const kMonthsItalian[] = {
+    L"Gennaio", L"Febbraio", L"Marzo", L"Aprile",
+    L"Maggio", L"Giugno", L"Luglio", L"Agosto",
+    L"Settembre", L"Ottobre", L"Novembre", L"Dicembre"
+};
 
 static std::wstring FormatWeekday(const SYSTEMTIME& st) {
-  return kWeekdays[st.wDayOfWeek % 7];
+  const bool italian = g_settings.language == L"italian";
+
+  const wchar_t* const* weekdays = italian
+      ? kWeekdaysItalian
+      : kWeekdaysEnglish;
+
+  return weekdays[st.wDayOfWeek % 7];
 }
 
 static std::wstring FormatTime(const SYSTEMTIME& st) {
@@ -847,8 +813,22 @@ static std::wstring FormatTime(const SYSTEMTIME& st) {
 
 static std::wstring FormatDate(const SYSTEMTIME& st) {
   wchar_t b[64]{};
+
   const unsigned month = std::clamp<unsigned>(st.wMonth, 1, 12);
-  swprintf_s(b, L"%02u %s %04u", st.wDay, kMonths[month - 1], st.wYear);
+
+  const wchar_t* const* months =
+      g_settings.language == L"italian"
+          ? kMonthsItalian
+          : kMonthsEnglish;
+
+  swprintf_s(
+      b,
+      L"%02u %s %04u",
+      st.wDay,
+      months[month - 1],
+      st.wYear
+  );
+
   return b;
 }
 
@@ -1332,7 +1312,8 @@ static std::wstring MonitorKey(const MonitorEntry& entry) {
   return name.empty() ? L"DISPLAY" : name;
 }
 
-// "\\.\DISPLAY2" -> 2, matching the number Windows shows in Display settings.
+// "\\.\DISPLAY2" -> 2. This is Windows' internal display number; it usually
+// matches Settings > Display > Identify, but not always.
 static int MonitorNumber(const MonitorEntry& entry) {
   const std::wstring device = entry.info.szDevice;
   size_t end = device.size();
@@ -1384,22 +1365,55 @@ static void CreateOverlay(const MonitorEntry& monitor) {
   // to resize as the text changes.
   int contentWidth = 0;
   if (g_settings.showWeekday) {
-    const RowStyle style = StyleForRow(overlay, Row::Day);
-    for (const wchar_t* name : kWeekdays)
-      contentWidth = std::max(contentWidth, LayoutRow(measureDc, name, style).width);
+  const RowStyle style = StyleForRow(overlay, Row::Day);
+
+  const wchar_t* const* weekdays =
+      g_settings.language == L"italian"
+          ? kWeekdaysItalian
+          : kWeekdaysEnglish;
+
+  for (const wchar_t* name : kWeekdaysEnglish) {
+    contentWidth = std::max(
+        contentWidth,
+        LayoutRow(measureDc, name, style).width
+    );
   }
+
+  for (const wchar_t* name : kWeekdaysItalian) {
+    contentWidth = std::max(
+        contentWidth,
+        LayoutRow(measureDc, name, style).width
+    );
+  }
+}
   const int dateNudge = std::abs(Scale(g_settings.dateLeftOffset, overlay->dpi));
   const int timeNudge = std::abs(Scale(g_settings.timeLeftOffset, overlay->dpi));
   int nudge = 0;
   if (g_settings.showDate) {
-    const RowStyle style = StyleForRow(overlay, Row::Date);
-    for (const wchar_t* month : kMonths) {
-      const std::wstring sample = std::wstring(L"00 ") + month + L" 0000";
-      contentWidth = std::max(contentWidth,
-          LayoutRow(measureDc, sample, style).width);
-    }
-    nudge = std::max(nudge, dateNudge);
+  const RowStyle style = StyleForRow(overlay, Row::Date);
+
+  for (const wchar_t* month : kMonthsEnglish) {
+    const std::wstring sample =
+        std::wstring(L"00 ") + month + L" 0000";
+
+    contentWidth = std::max(
+        contentWidth,
+        LayoutRow(measureDc, sample, style).width
+    );
   }
+
+  for (const wchar_t* month : kMonthsItalian) {
+    const std::wstring sample =
+        std::wstring(L"00 ") + month + L" 0000";
+
+    contentWidth = std::max(
+        contentWidth,
+        LayoutRow(measureDc, sample, style).width
+    );
+  }
+
+  nudge = std::max(nudge, dateNudge);
+}
   if (g_settings.showTime) {
     const RowStyle style = StyleForRow(overlay, Row::Time);
     std::vector<std::wstring> samples;
@@ -1485,6 +1499,14 @@ static void LoadLetterColors(const wchar_t* group, size_t count,
 }
 
 static void LoadSettings() {
+    // Language
+  g_settings.language = LoadStringSetting(
+      L"language", L"english");
+
+  if (g_settings.language != L"italian" &&
+      g_settings.language != L"english") {
+    g_settings.language = L"english";
+  }
   // Layout
   g_settings.mainHeading = LoadStringSetting(L"mainHeading", L"day");
   if (g_settings.mainHeading != L"day" &&
@@ -1599,7 +1621,8 @@ static bool SameArray(const COLORREF (&first)[N], const COLORREF (&second)[N]) {
 
 // Everything except the lock flag and the dragged position.
 static bool SameAppearanceSettings(const Settings& a, const Settings& b) {
-  return a.mainHeading == b.mainHeading &&
+  return a.language == b.language &&
+      a.mainHeading == b.mainHeading &&
       a.alignment == b.alignment &&
       a.showWeekday == b.showWeekday &&
       a.showDate == b.showDate &&
